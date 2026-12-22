@@ -1,7 +1,2 @@
-todo.*
-.~lock.*
-*.xcf
-.idea
-datapackage_url.json
-WL3-AP-PopTracker-Pack.zip
-WL3-AP-PopTracker-Pack-test.zip
+WL3AP.zip
+*.zip

@@ -1,0 +1,183 @@
+[
+  {
+    "name": "out_of_the_woods",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow01_n1_out_of_the_woods.png"
+  },
+  {
+    "name": "the_peaceful_village",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow02_n2_the_peaceful_village.png"
+  },
+  {
+    "name": "the_vast_plain",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow03_n3_the_vast_plain.png"
+  },
+  {
+    "name": "bank_of_the_wild_river",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow04_n4_bank_of_the_wild_river.png"
+  },
+  {
+    "name": "the_tidal_coast",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow05_n5_the_tidal_coast.png"
+  },
+  {
+    "name": "sea_turtle_rocks",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow06_n6_sea_turtle_rocks.png"
+  },
+  {
+    "name": "desert_ruins",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow07_w1_desert_ruins.png"
+  },
+  {
+    "name": "the_volcanos_base",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow08_w2_the_volcanos_base.png"
+  },
+  {
+    "name": "the_pool_of_rain",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow09_w3_the_pool_of_rain.png"
+  },
+  {
+    "name": "a_town_in_chaos",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow10_w4_a_town_in_chaos.png"
+  },
+  {
+    "name": "beneath_the_waves",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow11_w5_beneath_the_waves.png"
+  },
+  {
+    "name": "the_west_crater",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow12_w6_the_west_crater.png"
+  },
+  {
+    "name": "the_grasslands",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow13_s1_the_grasslands.png"
+  },
+  {
+    "name": "the_big_bridge",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow14_s2_the_big_bridge.png"
+  },
+  {
+    "name": "tower_of_revival",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow15_s3_tower_of_revival.png"
+  },
+  {
+    "name": "the_steep_canyon",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow16_s4_the_steep_canyon.png"
+  },
+  {
+    "name": "cave_of_flames",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow17_s5_cave_of_flames.png"
+  },
+  {
+    "name": "above_the_clouds",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow18_s6_above_the_clouds.png"
+  },
+  {
+    "name": "the_stagnant_swamp",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow19_e1_the_stagnant_swamp.png"
+  },
+  {
+    "name": "the_frigid_sea",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow20_e2_the_frigid_sea.png"
+  },
+  {
+    "name": "castle_of_illusions",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow21_e3_castle_of_illusions.png"
+  },
+  {
+    "name": "the_colossal_hole",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow22_e4_the_colossal_hole.png"
+  },
+  {
+    "name": "the_warped_void",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow23_e5_the_warped_void.png"
+  },
+  {
+    "name": "the_east_crater",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow24_e6_the_east_crater.png"
+  },
+  {
+    "name": "forest_of_fear",
+    "location_size": 32,
+    "location_border_thickness": 2,
+    "location_icon_size": 40,
+    "img": "images_locked/ow25_e7_forest_of_fear.png"
+  },
+  {
+    "name": "overworld",
+    "location_size": 56,
+    "location_border_thickness": 3,
+    "img": "images/overworld.png"
+  }
+]

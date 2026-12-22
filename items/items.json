@@ -1,2046 +1,1828 @@
 [
-    {
-        "name": "garlic",
-        "type": "toggle",
-        "img": "images/items/garlic.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "garlic"
-    },
-    {
-        "name": "High Jump Boots",
-        "type": "toggle",
-        "img": "images/items/highjumpboots.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "highjumpboots"
-    },
-    {
-        "name": "Telephone",
-        "type": "toggle",
-        "img": "images/items/telephone.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "telephone"
-    },
-    {
-        "name": "Pouch",
-        "type": "toggle",
-        "img": "images/items/pouch.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "pouch"
-    },
-    {
-        "name": "Gold Music Box",
-        "type": "toggle",
-        "img": "images/items/goldmusicbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "goldmusicbox,musicbox"
-    },
-    {
-        "name": "Red Chemical",
-        "type": "toggle",
-        "img": "images/items/redchemical.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "redchemical"
-    },
-    {
-        "name": "Key Card Red",
-        "type": "toggle",
-        "img": "images/items/keycardred.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "keycardred"
-    },
-    {
-        "name": "Demon's Blood",
-        "type": "toggle",
-        "img": "images/items/demonsblood.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "demonsblood"
-    },
-    {
-        "name": "Truck Wheel",
-        "type": "toggle",
-        "img": "images/items/truckwheel.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "truckwheel"
-    },
-    {
-        "name": "Cyan Crayon",
-        "type": "toggle",
-        "img": "images/items/cyancrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "cyancrayon"
-    },
-    {
-        "name": "Heart Crest",
-        "type": "toggle",
-        "img": "images/items/heartcrest.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "heartcrest"
-    },
-    {
-        "name": "Fighter Mannequin",
-        "type": "toggle",
-        "img": "images/items/fightermannequin.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "fightermannequin"
-    },
-    {
-        "name": "Golden Right Eye",
-        "type": "toggle",
-        "img": "images/items/goldenrighteye.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "goldenrighteye"
-    },
-    {
-        "name": "Axe",
-        "type": "toggle",
-        "img": "images/items/axe.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "axe"
-    },
-    {
-        "name": "Key Card Blue",
-        "type": "toggle",
-        "img": "images/items/keycardblue.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "keycardblue"
-    },
-    {
-        "name": "Blue Chemical",
-        "type": "toggle",
-        "img": "images/items/bluechemical.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluechemical"
-    },
-    {
-        "name": "Full Moon Gong",
-        "type": "toggle",
-        "img": "images/items/fullmoongong.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "fullmoongong"
-    },
-    {
-        "name": "Goblet",
-        "type": "toggle",
-        "img": "images/items/goblet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "goblet"
-    },
-    {
-        "name": "Saber",
-        "type": "toggle",
-        "img": "images/items/saber.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "saber"
-    },
-    {
-        "name": "Foot of Stone",
-        "type": "toggle",
-        "img": "images/items/footofstone.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "footofstone"
-    },
-    {
-        "name": "Flute",
-        "type": "toggle",
-        "img": "images/items/flute.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "flute"
-    },
-    {
-        "name": "Air Pump",
-        "type": "toggle",
-        "img": "images/items/airpump.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "airpump"
-    },
-    {
-        "name": "Crown",
-        "type": "toggle",
-        "img": "images/items/crown.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "crown"
-    },
-    {
-        "name": "Torch",
-        "type": "toggle",
-        "img": "images/items/torch.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "torch"
-    },
-    {
-        "name": "Jar",
-        "type": "toggle",
-        "img": "images/items/jar.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "jar"
-    },
-    {
-        "name": "Sun Medallion Top",
-        "type": "toggle",
-        "img": "images/items/sunmedalliontop.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "sunmedalliontop"
-    },
-    {
-        "name": "Spiked Helmet",
-        "type": "toggle",
-        "img": "images/items/spikedhelmet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "spikedhelmet"
-    },
-    {
-        "name": "Mystery Handle",
-        "type": "toggle",
-        "img": "images/items/mysteryhandle.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "mysteryhandle"
-    },
-    {
-        "name": "Pocket Pet",
-        "type": "toggle",
-        "img": "images/items/pocketpet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "pocketpet"
-    },
-    {
-        "name": "Jackhammer",
-        "type": "toggle",
-        "img": "images/items/jackhammer.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "jackhammer"
-    },
-    {
-        "name": "Night Vision Scope",
-        "type": "toggle",
-        "img": "images/items/nightvisionscope.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "nightvisionscope"
-    },
-    {
-        "name": "Teapot",
-        "type": "toggle",
-        "img": "images/items/teapot.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "teapot"
-    },
-    {
-        "name": "Golden Left Eye",
-        "type": "toggle",
-        "img": "images/items/goldenlefteye.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "goldenlefteye"
-    },
-    {
-        "name": "Treasure Map",
-        "type": "toggle",
-        "img": "images/items/treasuremap.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "treasuremap"
-    },
-    {
-        "name": "Eye of the Storm",
-        "type": "toggle",
-        "img": "images/items/eyeofthestorm.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "eyeofthestorm"
-    },
-    {
-        "name": "Magnifying Glass",
-        "type": "toggle",
-        "img": "images/items/magnifyingglass.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "magnifyingglass"
-    },
-    {
-        "name": "Yellow Crayon",
-        "type": "toggle",
-        "img": "images/items/yellowcrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "yellowcrayon"
-    },
-    {
-        "name": "Blue Crayon",
-        "type": "toggle",
-        "img": "images/items/bluecrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluecrayon"
-    },
-    {
-        "name": "Warp Compact",
-        "type": "toggle",
-        "img": "images/items/warpcompact.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "warpcompact"
-    },
-    {
-        "name": "Left Glass Eye",
-        "type": "toggle",
-        "img": "images/items/leftglasseye.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "leftglasseye"
-    },
-    {
-        "name": "Overalls",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Lead Overalls",
-                "inherit_codes": true,
-                "img": "/images/items/leadoveralls.png",
-                "codes": "overalls, overalls_stage1"
-            },
-            {
-                "name": "Super Jump Slam Overalls",
-                "inherit_codes": true,
-                "img": "/images/items/superjumpslamoveralls.png",
-                "codes": "overalls_stage2"
-            }
-        ]
-    },
-    {
-        "name": "Flippers",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Swimming Flippers",
-                "inherit_codes": true,
-                "img": "/images/items/swimmingflippers.png",
-                "codes": "flippers, flippers_stage1"
-            },
-            {
-                "name": "Prince Frog's Gloves",
-                "inherit_codes": true,
-                "img": "/images/items/princefrogsgloves.png",
-                "codes": "flippers_stage2"
-            }
-        ]
-    },
-    {
-        "name": "Diamonds Crest",
-        "type": "toggle",
-        "img": "images/items/diamondscrest.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "diamondscrest"
-    },
-    {
-        "name": "Clubs Crest",
-        "type": "toggle",
-        "img": "images/items/clubscrest.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "clubscrest"
-    },
-    {
-        "name": "Minicar",
-        "type": "toggle",
-        "img": "images/items/minicar.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "minicar"
-    },
-    {
-        "name": "Earthen Figure",
-        "type": "toggle",
-        "img": "images/items/earthenfigure.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "earthenfigure"
-    },
-    {
-        "name": "Sun Medallion Bottom",
-        "type": "toggle",
-        "img": "images/items/sunmedallionbottom.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "sunmedallionbottom"
-    },
-    {
-        "name": "Sky Key",
-        "type": "toggle",
-        "img": "images/items/skykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "skykey"
-    },
-    {
-        "name": "Pink Crayon",
-        "type": "toggle",
-        "img": "images/items/pinkcrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "pinkcrayon"
-    },
-    {
-        "name": "Brown Crayon",
-        "type": "toggle",
-        "img": "images/items/browncrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "browncrayon"
-    },
-    {
-        "name": "Statue",
-        "type": "toggle",
-        "img": "images/items/statue.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "statue"
-    },
-    {
-        "name": "Castle Brick",
-        "type": "toggle",
-        "img": "images/items/castlebrick.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "castlebrick"
-    },
-    {
-        "name": "Blue Music Box",
-        "type": "toggle",
-        "img": "images/items/bluemusicbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluemusicbox,musicbox"
-    },
-    {
-        "name": "Red Music Box",
-        "type": "toggle",
-        "img": "images/items/redmusicbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "redmusicbox,musicbox"
-    },
-    {
-        "name": "Grab",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Grab Glove",
-                "inherit_codes": true,
-                "img": "/images/items/grabglove.png",
-                "codes": "grab, grab_stage1"
-            },
-            {
-                "name": "Super Grab Gloves",
-                "inherit_codes": true,
-                "img": "/images/items/supergrabgloves.png",
-                "codes": "grab_stage2"
-            }
-        ]
-    },
-    {
-        "name": "UFO",
-        "type": "toggle",
-        "img": "images/items/ufo.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "ufo"
-    },
-    {
-        "name": "Rust Spray",
-        "type": "toggle",
-        "img": "images/items/rustspray.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "rustspray"
-    },
-    {
-        "name": "Green Music Box",
-        "type": "toggle",
-        "img": "images/items/greenmusicbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greenmusicbox,musicbox"
-    },
-    {
-        "name": "Tusk Blue",
-        "type": "toggle",
-        "img": "images/items/tuskblue.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tuskblue"
-    },
-    {
-        "name": "Warp Removal Apparatus",
-        "type": "toggle",
-        "img": "images/items/warpremovalapparatus.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "warpremovalapparatus"
-    },
-    {
-        "name": "Fire Drencher",
-        "type": "toggle",
-        "img": "images/items/firedrencher.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "firedrencher"
-    },
-    {
-        "name": "Electric Fan Propeller",
-        "type": "toggle",
-        "img": "images/items/electricfanpropeller.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "electricfanpropeller"
-    },
-    {
-        "name": "Explosive Plunger Box",
-        "type": "toggle",
-        "img": "images/items/explosiveplungerbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "explosiveplungerbox"
-    },
-    {
-        "name": "Green Crayon",
-        "type": "toggle",
-        "img": "images/items/greencrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greencrayon"
-    },
-    {
-        "name": "Magic Seeds",
-        "type": "toggle",
-        "img": "images/items/magicseeds.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "magicseeds"
-    },
-    {
-        "name": "Rocket",
-        "type": "toggle",
-        "img": "images/items/rocket.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "rocket"
-    },
-    {
-        "name": "Spades Crest",
-        "type": "toggle",
-        "img": "images/items/spadescrest.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "spadescrest"
-    },
-    {
-        "name": "Pickaxe",
-        "type": "toggle",
-        "img": "images/items/pickaxe.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "pickaxe"
-    },
-    {
-        "name": "Scissors",
-        "type": "toggle",
-        "img": "images/items/scissors.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "scissors"
-    },
-    {
-        "name": "Gold Magic",
-        "type": "toggle",
-        "img": "images/items/goldmagic.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "goldmagic"
-    },
-    {
-        "name": "Day or Night Spell",
-        "type": "toggle",
-        "img": "images/items/dayornightspell.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "dayornightspell"
-    },
-    {
-        "name": "Right Glass Eye",
-        "type": "toggle",
-        "img": "images/items/rightglasseye.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "rightglasseye"
-    },
-    {
-        "name": "Red Crayon",
-        "type": "toggle",
-        "img": "images/items/redcrayon.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "redcrayon"
-    },
-    {
-        "name": "Locomotive",
-        "type": "toggle",
-        "img": "images/items/locomotive.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "locomotive"
-    },
-    {
-        "name": "Sapling of Growth",
-        "type": "toggle",
-        "img": "images/items/saplingofgrowth.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "saplingofgrowth"
-    },
-    {
-        "name": "Yellow Music Box",
-        "type": "toggle",
-        "img": "images/items/yellowmusicbox.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "yellowmusicbox,musicbox"
-    },
-    {
-        "name": "Scepter",
-        "type": "toggle",
-        "img": "images/items/scepter.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "scepter"
-    },
-    {
-        "name": "Ornamental Fan",
-        "type": "toggle",
-        "img": "images/items/ornamentalfan.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "ornamentalfan"
-    },
-    {
-        "name": "Lantern",
-        "type": "toggle",
-        "img": "images/items/lantern.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "lantern"
-    },
-    {
-        "name": "Magical Flame",
-        "type": "toggle",
-        "img": "images/items/magicalflame.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "magicalflame"
-    },
-    {
-        "name": "lantern&magicalflame",
-        "type": "toggle",
-        "img": "images/items/lantern&magicalflame.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "lantern&magicalflame"
-    },
-    {
-        "name": "Gear1",
-        "type": "toggle",
-        "img": "images/items/gear1.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "gear1"
-    },
-    {
-        "name": "Gear2",
-        "type": "toggle",
-        "img": "images/items/gear2.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "gear2"
-    },
-    {
-        "name": "gears",
-        "type": "toggle",
-        "img": "images/items/gears.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "gears"
-    },
-    {
-        "name": "Blue Book",
-        "type": "toggle",
-        "img": "images/items/bluebook.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluebook"
-    },
-    {
-        "name": "Magic Wand",
-        "type": "toggle",
-        "img": "images/items/magicwand.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "magicwand"
-    },
-    {
-        "name": "bluebook&magicwand",
-        "type": "toggle",
-        "img": "images/items/bluebook&magicwand.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluebook&magicwand"
-    },
-    {
-        "name": "Trident",
-        "type": "toggle",
-        "img": "images/items/trident.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "trident"
-    },
-    {
-        "name": "Yellow Book",
-        "type": "toggle",
-        "img": "images/items/yellowbook.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "yellowbook"
-    },
-    {
-        "name": "trident&yellowbook",
-        "type": "toggle",
-        "img": "images/items/trident&yellowbook.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "trident&yellowbook"
-    },
-    {
-        "name": "Skull Ring Blue",
-        "type": "toggle",
-        "img": "images/items/skullringblue.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "skullringblue"
-    },
-    {
-        "name": "Skull Ring Red",
-        "type": "toggle",
-        "img": "images/items/skullringred.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "skullringred"
-    },
-    {
-        "name": "skullring",
-        "type": "toggle",
-        "img": "images/items/skullring.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "skullring"
-    },
-    {
-        "name": "Blue Tablet",
-        "type": "toggle",
-        "img": "images/items/bluetablet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluetablet"
-    },
-    {
-        "name": "Green Tablet",
-        "type": "toggle",
-        "img": "images/items/greentablet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greentablet"
-    },
-    {
-        "name": "tablets",
-        "type": "toggle",
-        "img": "images/items/tablets.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tablets"
-    },
-    {
-        "name": "Top Half of Scroll",
-        "type": "toggle",
-        "img": "images/items/tophalfofscroll.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tophalfofscroll"
-    },
-    {
-        "name": "Bottom Half of Scroll",
-        "type": "toggle",
-        "img": "images/items/bottomhalfofscroll.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bottomhalfofscroll"
-    },
-    {
-        "name": "scroll",
-        "type": "toggle",
-        "img": "images/items/scroll.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "scroll"
-    },
-    {
-        "name": "Tusk Red",
-        "type": "toggle",
-        "img": "images/items/tuskred.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tuskred"
-    },
-    {
-        "name": "Green Flower",
-        "type": "toggle",
-        "img": "images/items/greenflower.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greenflower"
-    },
-    {
-        "name": "tuskset",
-        "type": "toggle",
-        "img": "images/items/tuskset.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tuskset"
-    },
-    {
-        "name": "Blank Placeholder",
-        "type": "toggle",
-        "img": "images/items/blank.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "blank"
-    },
-    {
-        "name": "N1 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n1grey"
-    },
-    {
-        "name": "N1 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n1red"
-    },
-    {
-        "name": "N1 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n1green"
-    },
-    {
-        "name": "N1 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n1blue"
-    },
-    {
-        "name": "N2 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n2grey"
-    },
-    {
-        "name": "N2 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n2red"
-    },
-    {
-        "name": "N2 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n2green"
-    },
-    {
-        "name": "N2 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n2blue"
-    },
-    {
-        "name": "N3 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n3grey"
-    },
-    {
-        "name": "N3 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n3red"
-    },
-    {
-        "name": "N3 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n3green"
-    },
-    {
-        "name": "N3 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n3blue"
-    },
-    {
-        "name": "N4 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n4grey"
-    },
-    {
-        "name": "N4 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n4red"
-    },
-    {
-        "name": "N4 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n4green"
-    },
-    {
-        "name": "N4 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n4blue"
-    },
-    {
-        "name": "N5 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n5grey"
-    },
-    {
-        "name": "N5 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n5red"
-    },
-    {
-        "name": "N5 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n5green"
-    },
-    {
-        "name": "N5 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n5blue"
-    },
-    {
-        "name": "N6 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n6grey"
-    },
-    {
-        "name": "N6 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n6red"
-    },
-    {
-        "name": "N6 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n6green"
-    },
-    {
-        "name": "N6 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "n6blue"
-    },
-    {
-        "name": "W1 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w1grey"
-    },
-    {
-        "name": "W1 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w1red"
-    },
-    {
-        "name": "W1 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w1green"
-    },
-    {
-        "name": "W1 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w1blue"
-    },
-    {
-        "name": "W2 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w2grey"
-    },
-    {
-        "name": "W2 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w2red"
-    },
-    {
-        "name": "W2 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w2green"
-    },
-    {
-        "name": "W2 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w2blue"
-    },
-    {
-        "name": "W3 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w3grey"
-    },
-    {
-        "name": "W3 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w3red"
-    },
-    {
-        "name": "W3 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w3green"
-    },
-    {
-        "name": "W3 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w3blue"
-    },
-    {
-        "name": "W4 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w4grey"
-    },
-    {
-        "name": "W4 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w4red"
-    },
-    {
-        "name": "W4 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w4green"
-    },
-    {
-        "name": "W4 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w4blue"
-    },
-    {
-        "name": "W5 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w5grey"
-    },
-    {
-        "name": "W5 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w5red"
-    },
-    {
-        "name": "W5 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w5green"
-    },
-    {
-        "name": "W5 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w5blue"
-    },
-    {
-        "name": "W6 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w6grey"
-    },
-    {
-        "name": "W6 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w6red"
-    },
-    {
-        "name": "W6 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w6green"
-    },
-    {
-        "name": "W6 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "w6blue"
-    },
-    {
-        "name": "S1 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s1grey"
-    },
-    {
-        "name": "S1 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s1red"
-    },
-    {
-        "name": "S1 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s1green"
-    },
-    {
-        "name": "S1 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s1blue"
-    },
-    {
-        "name": "S2 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s2grey"
-    },
-    {
-        "name": "S2 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s2red"
-    },
-    {
-        "name": "S2 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s2green"
-    },
-    {
-        "name": "S2 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s2blue"
-    },
-    {
-        "name": "S3 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s3grey"
-    },
-    {
-        "name": "S3 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s3red"
-    },
-    {
-        "name": "S3 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s3green"
-    },
-    {
-        "name": "S3 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s3blue"
-    },
-    {
-        "name": "S4 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s4grey"
-    },
-    {
-        "name": "S4 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s4red"
-    },
-    {
-        "name": "S4 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s4green"
-    },
-    {
-        "name": "S4 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s4blue"
-    },
-    {
-        "name": "S5 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s5grey"
-    },
-    {
-        "name": "S5 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s5red"
-    },
-    {
-        "name": "S5 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s5green"
-    },
-    {
-        "name": "S5 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s5blue"
-    },
-    {
-        "name": "S6 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s6grey"
-    },
-    {
-        "name": "S6 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s6red"
-    },
-    {
-        "name": "S6 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s6green"
-    },
-    {
-        "name": "S6 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "s6blue"
-    },
-    {
-        "name": "E1 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e1grey"
-    },
-    {
-        "name": "E1 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e1red"
-    },
-    {
-        "name": "E1 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e1green"
-    },
-    {
-        "name": "E1 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e1blue"
-    },
-    {
-        "name": "E2 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e2grey"
-    },
-    {
-        "name": "E2 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e2red"
-    },
-    {
-        "name": "E2 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e2green"
-    },
-    {
-        "name": "E2 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e2blue"
-    },
-    {
-        "name": "E3 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e3grey"
-    },
-    {
-        "name": "E3 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e3red"
-    },
-    {
-        "name": "E3 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e3green"
-    },
-    {
-        "name": "E3 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e3blue"
-    },
-    {
-        "name": "E4 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e4grey"
-    },
-    {
-        "name": "E4 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e4red"
-    },
-    {
-        "name": "E4 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e4green"
-    },
-    {
-        "name": "E4 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e4blue"
-    },
-    {
-        "name": "E5 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e5grey"
-    },
-    {
-        "name": "E5 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e5red"
-    },
-    {
-        "name": "E5 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e5green"
-    },
-    {
-        "name": "E5 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e5blue"
-    },
-    {
-        "name": "E6 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e6grey"
-    },
-    {
-        "name": "E6 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e6red"
-    },
-    {
-        "name": "E6 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e6green"
-    },
-    {
-        "name": "E6 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e6blue"
-    },
-    {
-        "name": "E7 Grey Key",
-        "type": "toggle",
-        "img": "images/items/greykey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e7grey"
-    },
-    {
-        "name": "E7 Red Key",
-        "type": "toggle",
-        "img": "images/items/redkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e7red"
-    },
-    {
-        "name": "E7 Green Key",
-        "type": "toggle",
-        "img": "images/items/greenkey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e7green"
-    },
-    {
-        "name": "E7 Blue Key",
-        "type": "toggle",
-        "img": "images/items/bluekey.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "e7blue"
-    },
-    {
-        "name": "N1 Out of the Woods",
-        "type": "static",
-        "img": "images/labels/n1.png",
-        "codes": "n1"
-    },
-    {
-        "name": "N2 The Peaceful Village",
-        "type": "static",
-        "img": "images/labels/n2.png",
-        "codes": "n2"
-    },
-    {
-        "name": "N3 The Vast Plain",
-        "type": "static",
-        "img": "images/labels/n3.png",
-        "codes": "n3"
-    },
-    {
-        "name": "N4 Bank of the Wild River",
-        "type": "static",
-        "img": "images/labels/n4.png",
-        "codes": "n4"
-    },
-    {
-        "name": "N5 The Tidal Coast",
-        "type": "static",
-        "img": "images/labels/n5.png",
-        "codes": "n5"
-    },
-    {
-        "name": "N6 Sea Turtle Rock",
-        "type": "static",
-        "img": "images/labels/n6.png",
-        "codes": "n6"
-    },
-    {
-        "name": "W1 Desert Ruins",
-        "type": "static",
-        "img": "images/labels/w1.png",
-        "codes": "w1"
-    },
-    {
-        "name": "W2 The Volcano's Base",
-        "type": "static",
-        "img": "images/labels/w2.png",
-        "codes": "w2"
-    },
-    {
-        "name": "W3 The Pool of Rain",
-        "type": "static",
-        "img": "images/labels/w3.png",
-        "codes": "w3"
-    },
-    {
-        "name": "W4 A Town in Chaos",
-        "type": "static",
-        "img": "images/labels/w4.png",
-        "codes": "w4"
-    },
-    {
-        "name": "W5 Beneath the Waves",
-        "type": "static",
-        "img": "images/labels/w5.png",
-        "codes": "w5"
-    },
-    {
-        "name": "W6 The West Crater",
-        "type": "static",
-        "img": "images/labels/w6.png",
-        "codes": "w6"
-    },
-    {
-        "name": "S1 The Grasslands",
-        "type": "static",
-        "img": "images/labels/s1.png",
-        "codes": "s1"
-    },
-    {
-        "name": "S2 The Big Bridge",
-        "type": "static",
-        "img": "images/labels/s2.png",
-        "codes": "s2"
-    },
-    {
-        "name": "S3 Tower of Revival",
-        "type": "static",
-        "img": "images/labels/s3.png",
-        "codes": "s3"
-    },
-    {
-        "name": "S4 The Steep Canyon",
-        "type": "static",
-        "img": "images/labels/s4.png",
-        "codes": "s4"
-    },
-    {
-        "name": "S5 Cave of Flames",
-        "type": "static",
-        "img": "images/labels/s5.png",
-        "codes": "s5"
-    },
-    {
-        "name": "S6 Above the Clouds",
-        "type": "static",
-        "img": "images/labels/s6.png",
-        "codes": "s6"
-    },
-    {
-        "name": "E1 The Stagnant Swamp",
-        "type": "static",
-        "img": "images/labels/e1.png",
-        "codes": "e1"
-    },
-    {
-        "name": "E2 The Frigid Sea",
-        "type": "static",
-        "img": "images/labels/e2.png",
-        "codes": "e2"
-    },
-    {
-        "name": "E3 Castle of Illusions",
-        "type": "static",
-        "img": "images/labels/e3.png",
-        "codes": "e3"
-    },
-    {
-        "name": "E4 The Colossal Hole",
-        "type": "static",
-        "img": "images/labels/e4.png",
-        "codes": "e4"
-    },
-    {
-        "name": "E5 The Warped Void",
-        "type": "static",
-        "img": "images/labels/e5.png",
-        "codes": "e5"
-    },
-    {
-        "name": "E6 The East Crater",
-        "type": "static",
-        "img": "images/labels/e6.png",
-        "codes": "e6"
-    },
-    {
-        "name": "E7 Forest of Fear",
-        "type": "static",
-        "img": "images/labels/e7.png",
-        "codes": "e7"
-    },
-    {
-        "name": "Zombie Form",
-        "type": "toggle",
-        "img": "images/items/zombie.png",
-        "codes": "zombie"
-    },
-    {
+  {
+    "name": "Zombie Form",
+    "type": "toggle",
+    "img": "images/items/zombie.png"
+  },
+  {
+    "name": "Progressive Vampire",
+    "type": "progressive",
+    "stages": [
+      {
         "name": "Progressive Vampire",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Vampire Form",
-                "inherit_codes": true,
-                "img": "images/items/vampire.png",
-                "codes": "vampire, vampire_stage1"
-            },
-            {
-                "name": "Bat Form",
-                "inherit_codes": true,
-                "img": "images/items/bat.png",
-                "codes": "bat, vampire_stage1"
-            }
-        ]
-    },
-    {
-        "name": "Puffy Form",
-        "type": "toggle",
-        "img": "images/items/puffy.png",
-        "codes": "puffy"
-    },
-    {
-        "name": "Flat Form",
-        "type": "toggle",
-        "img": "images/items/flat.png",
-        "codes": "flat"
-    },
-    {
-        "name": "Invisible Form",
-        "type": "toggle",
-        "img": "images/items/invisible.png",
-        "codes": "invisible"
-    },
-    {
-        "name": "Fat Form",
-        "type": "toggle",
-        "img": "images/items/Fat.png",
-        "codes": "fat"
-    },
-    {
-        "name": "Ice Form",
-        "type": "toggle",
-        "img": "images/items/ice.png",
-        "codes": "ice"
-    },
-    {
-        "name": "Bouncy Form",
-        "type": "toggle",
-        "img": "images/items/bouncy.png",
-        "codes": "bouncy"
-    },
-    {
-        "name": "Yarn Form",
-        "type": "toggle",
-        "img": "images/items/yarn.png",
-        "codes": "yarn"
-    },
-    {
-        "name": "Snowman Form",
-        "type": "toggle",
-        "img": "images/items/snow.png",
-        "codes": "snowman"
-    },
-    {
-        "name": "Fire Form",
-        "type": "toggle",
-        "img": "images/items/fire.png",
-        "codes": "fire"
-    },
-    {
-        "name": "Glitched Logic",
-        "type": "progressive",
-        "loop": true,
-        "allow_disabled": false,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Glitchless Logic",
-                "inherit_codes": true,
-                "img": "images/settings/glitchless.png",
-                "codes": "glitchlogic, glitchless"
-            },
-            {
-                "name": "Easy Glitches",
-                "inherit_codes": true,
-                "img": "images/settings/easyglitches.png",
-                "codes": "easyglitches"
-            },
-            {
-                "name": "All Glitches",
-                "inherit_codes": true,
-                "img": "images/settings/glitched.png",
-                "codes": "glitched, hardglitches, glitches"
-            }
-        ]
-    },
-    {
-        "name": "Logic Difficulty",
-        "type": "progressive",
-        "loop": true,
-        "allow_disabled": false,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Standard Logic",
-                "inherit_codes": true,
-                "img": "images/settings/standard.png",
-                "codes": "difficulty, standard"
-            },
-            {
-                "name": "Knowledge Check Logic",
-                "inherit_codes": true,
-                "img": "images/settings/knowledge.png",
-                "codes": "knowledge"
-            },
-            {
-                "name": "Hard Trick Logic",
-                "inherit_codes": true,
-                "img": "images/settings/hard.png",
-                "codes": "hard"
-            }
-        ]
-    },
-    {
-        "name": "Key Settings",
-        "type": "progressive",
-        "loop": true,
-        "allow_disabled": false,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Vanilla Keys",
-                "inherit_codes": false,
-                "img": "images/settings/vanillakeys.png",
-                "codes": "keysettings, vanilla, vanillakeys"
-            },
-            {
-                "name": "Keysanity",
-                "inherit_codes": false,
-                "img": "images/settings/keysanity.png",
-                "codes": "keysanity"
-            }
-        ]
-    },
-    {
-        "name": "Coin Settings",
-        "type": "progressive",
-        "loop": true,
-        "allow_disabled": false,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "Vanilla Music Coins",
-                "inherit_codes": false,
-                "img": "images/settings/vanillacoins.png",
-                "codes": "coinsettings, vanillacoins"
-            },
-            {
-                "name": "Coinsanity",
-                "inherit_codes": false,
-                "img": "images/settings/coinsanity.png",
-                "codes": "coinsanity"
-            }
-        ]
-    },
-    {
-        "name": "Goal Setting",
-        "type": "progressive",
-        "loop": true,
-        "allow_disabled": false,
-        "initial_stage_idx": 5,
-        "overlay_align": "center",
-        "stages": [
-            {
-                "name": "Zero Music Boxes",
-                "inherit_codes": false,
-                "img": "images/settings/0musicboxes.png",
-                "codes": "0musicboxes"
-            },
-            {
-                "name": "One Music Box",
-                "inherit_codes": false,
-                "img": "images/settings/1musicbox.png",
-                "codes": "1musicbox"
-            },
-            {
-                "name": "Two Music Boxes",
-                "inherit_codes": false,
-                "img": "images/settings/2musicboxes.png",
-                "codes": "2musicboxes"
-            },
-            {
-                "name": "Three Music Boxes",
-                "inherit_codes": false,
-                "img": "images/settings/3musicboxes.png",
-                "codes": "3musicboxes"
-            },
-            {
-                "name": "Four Music Boxes",
-                "inherit_codes": false,
-                "img": "images/settings/4musicboxes.png",
-                "codes": "4musicboxes"
-            },
-            {
-                "name": "Five Music Boxes",
-                "inherit_codes": false,
-                "img": "images/settings/5musicboxes.png",
-                "codes": "5musicboxes,goalsetting"
-            }
-        ]
-    }
+        "img": "images/items/vampire.png"
+      },
+      {
+        "name": "Progressive Vampire",
+        "img": "images/items/bat.png"
+      }
+    ]
+  },
+  {
+    "name": "Puffy Form",
+    "type": "toggle",
+    "img": "images/items/puffy.png"
+  },
+  {
+    "name": "Flat Form",
+    "type": "toggle",
+    "img": "images/items/flat.png"
+  },
+  {
+    "name": "Invisible Form",
+    "type": "toggle",
+    "img": "images/items/invisible.png"
+  },
+  {
+    "name": "Fat Form",
+    "type": "toggle",
+    "img": "images/items/fat.png"
+  },
+  {
+    "name": "Ice Skatin' Form",
+    "type": "toggle",
+    "img": "images/items/ice.png"
+  },
+  {
+    "name": "Bouncy Form",
+    "type": "toggle",
+    "img": "images/items/bouncy.png"
+  },
+  {
+    "name": "Yarn Form",
+    "type": "toggle",
+    "img": "images/items/yarn.png"
+  },
+  {
+    "name": "Snowman Form",
+    "type": "toggle",
+    "img": "images/items/snow.png"
+  },
+  {
+    "name": "Fire Form",
+    "type": "toggle",
+    "img": "images/items/fire.png"
+  },
+  {
+    "name": "Roll Form",
+    "type": "toggle",
+    "img": "images/items/rollform.png"
+  },
+  {
+    "name": "Yellow Music Box",
+    "type": "toggle",
+    "img": "images/items/yellowmusicbox.png"
+  },
+  {
+    "name": "Blue Music Box",
+    "type": "toggle",
+    "img": "images/items/bluemusicbox.png"
+  },
+  {
+    "name": "Green Music Box",
+    "type": "toggle",
+    "img": "images/items/greenmusicbox.png"
+  },
+  {
+    "name": "Red Music Box",
+    "type": "toggle",
+    "img": "images/items/redmusicbox.png"
+  },
+  {
+    "name": "Gold Music Box",
+    "type": "toggle",
+    "img": "images/items/goldmusicbox.png"
+  },
+  {
+    "name": "High Jump Boots",
+    "type": "toggle",
+    "img": "images/items/highjumpboots.png"
+  },
+  {
+    "name": "Garlic",
+    "type": "toggle",
+    "img": "images/items/garlic.png"
+  },
+  {
+    "name": "Spiked Helmet",
+    "type": "toggle",
+    "img": "images/items/spikedhelmet.png"
+  },
+  {
+    "name": "Lantern",
+    "type": "toggle",
+    "img": "images/items/lantern.png"
+  },
+  {
+    "name": "Magical Flame",
+    "type": "toggle",
+    "img": "images/items/magicalflame.png"
+  },
+  {
+    "name": "Torch",
+    "type": "toggle",
+    "img": "images/items/torch.png"
+  },
+  {
+    "name": "Gear 1",
+    "type": "toggle",
+    "img": "images/items/gear1.png"
+  },
+  {
+    "name": "Gear 2",
+    "type": "toggle",
+    "img": "images/items/gear2.png"
+  },
+  {
+    "name": "Warp Compact",
+    "type": "toggle",
+    "img": "images/items/warpcompact.png"
+  },
+  {
+    "name": "Jar",
+    "type": "toggle",
+    "img": "images/items/jar.png"
+  },
+  {
+    "name": "Treasure Map",
+    "type": "toggle",
+    "img": "images/items/treasuremap.png"
+  },
+  {
+    "name": "Blue Book",
+    "type": "toggle",
+    "img": "images/items/bluebook.png"
+  },
+  {
+    "name": "Sky Key",
+    "type": "toggle",
+    "img": "images/items/skykey.png"
+  },
+  {
+    "name": "Yellow Book",
+    "type": "toggle",
+    "img": "images/items/yellowbook.png"
+  },
+  {
+    "name": "Trident",
+    "type": "toggle",
+    "img": "images/items/trident.png"
+  },
+  {
+    "name": "Axe",
+    "type": "toggle",
+    "img": "images/items/axe.png"
+  },
+  {
+    "name": "Magic Wand",
+    "type": "toggle",
+    "img": "images/items/magicwand.png"
+  },
+  {
+    "name": "Skull Ring Blue",
+    "type": "toggle",
+    "img": "images/items/skullringblue.png"
+  },
+  {
+    "name": "Skull Ring Red",
+    "type": "toggle",
+    "img": "images/items/skullringred.png"
+  },
+  {
+    "name": "Blue Tablet",
+    "type": "toggle",
+    "img": "images/items/bluetablet.png"
+  },
+  {
+    "name": "Green Tablet",
+    "type": "toggle",
+    "img": "images/items/greentablet.png"
+  },
+  {
+    "name": "Ornamental Fan",
+    "type": "toggle",
+    "img": "images/items/ornamentalfan.png"
+  },
+  {
+    "name": "Top Half of Scroll",
+    "type": "toggle",
+    "img": "images/items/tophalfofscroll.png"
+  },
+  {
+    "name": "Bottom Half of Scroll",
+    "type": "toggle",
+    "img": "images/items/bottomhalfofscroll.png"
+  },
+  {
+    "name": "Tusk Blue",
+    "type": "toggle",
+    "img": "images/items/tuskblue.png"
+  },
+  {
+    "name": "Tusk Red",
+    "type": "toggle",
+    "img": "images/items/tuskred.png"
+  },
+  {
+    "name": "Green Flower",
+    "type": "toggle",
+    "img": "images/items/greenflower.png"
+  },
+  {
+    "name": "Blue Chemical",
+    "type": "toggle",
+    "img": "images/items/bluechemical.png"
+  },
+  {
+    "name": "Red Chemical",
+    "type": "toggle",
+    "img": "images/items/redchemical.png"
+  },
+  {
+    "name": "Air Pump",
+    "type": "toggle",
+    "img": "images/items/airpump.png"
+  },
+  {
+    "name": "Sapling of Growth",
+    "type": "toggle",
+    "img": "images/items/saplingofgrowth.png"
+  },
+  {
+    "name": "Night Vision Scope",
+    "type": "toggle",
+    "img": "images/items/nightvisionscope.png"
+  },
+  {
+    "name": "Electric Fan Propeller",
+    "type": "toggle",
+    "img": "images/items/electricfanpropeller.png"
+  },
+  {
+    "name": "Rust Spray",
+    "type": "toggle",
+    "img": "images/items/rustspray.png"
+  },
+  {
+    "name": "Statue",
+    "type": "toggle",
+    "img": "images/items/statue.png"
+  },
+  {
+    "name": "Explosive Plunger Box",
+    "type": "toggle",
+    "img": "images/items/explosiveplungerbox.png"
+  },
+  {
+    "name": "Scissors",
+    "type": "toggle",
+    "img": "images/items/scissors.png"
+  },
+  {
+    "name": "Castle Brick",
+    "type": "toggle",
+    "img": "images/items/castlebrick.png"
+  },
+  {
+    "name": "Warp Removal Apparatus",
+    "type": "toggle",
+    "img": "images/items/warpremovalapparatus.png"
+  },
+  {
+    "name": "Key Card Red",
+    "type": "toggle",
+    "img": "images/items/keycardred.png"
+  },
+  {
+    "name": "Key Card Blue",
+    "type": "toggle",
+    "img": "images/items/keycardblue.png"
+  },
+  {
+    "name": "Jackhammer",
+    "type": "toggle",
+    "img": "images/items/jackhammer.png"
+  },
+  {
+    "name": "Pick Axe",
+    "type": "toggle",
+    "img": "images/items/pickaxe.png"
+  },
+  {
+    "name": "Rocket",
+    "type": "toggle",
+    "img": "images/items/rocket.png"
+  },
+  {
+    "name": "Pocket Pet",
+    "type": "toggle",
+    "img": "images/items/pocketpet.png"
+  },
+  {
+    "name": "Mystery Handle",
+    "type": "toggle",
+    "img": "images/items/mysteryhandle.png"
+  },
+  {
+    "name": "Demon's Blood",
+    "type": "toggle",
+    "img": "images/items/demonsblood.png"
+  },
+  {
+    "name": "Gold Magic",
+    "type": "toggle",
+    "img": "images/items/goldmagic.png"
+  },
+  {
+    "name": "Fighter Mannequin",
+    "type": "toggle",
+    "img": "images/items/fightermannequin.png"
+  },
+  {
+    "name": "Truck Wheel",
+    "type": "toggle",
+    "img": "images/items/truckwheel.png"
+  },
+  {
+    "name": "Flute",
+    "type": "toggle",
+    "img": "images/items/flute.png"
+  },
+  {
+    "name": "Foot of Stone",
+    "type": "toggle",
+    "img": "images/items/footofstone.png"
+  },
+  {
+    "name": "Golden Right Eye",
+    "type": "toggle",
+    "img": "images/items/goldenrighteye.png"
+  },
+  {
+    "name": "Golden Left Eye",
+    "type": "toggle",
+    "img": "images/items/goldenlefteye.png"
+  },
+  {
+    "name": "Right Glass Eye",
+    "type": "toggle",
+    "img": "images/items/rightglasseye.png"
+  },
+  {
+    "name": "Left Glass Eye",
+    "type": "toggle",
+    "img": "images/items/leftglasseye.png"
+  },
+  {
+    "name": "Scepter",
+    "type": "toggle",
+    "img": "images/items/scepter.png"
+  },
+  {
+    "name": "Sun Medallion Top",
+    "type": "toggle",
+    "img": "images/items/sunmedalliontop.png"
+  },
+  {
+    "name": "Sun Medallion Bottom",
+    "type": "toggle",
+    "img": "images/items/sunmedallionbottom.png"
+  },
+  {
+    "name": "Eye of the Storm",
+    "type": "toggle",
+    "img": "images/items/eyeofthestorm.png"
+  },
+  {
+    "name": "Magic Seeds",
+    "type": "toggle",
+    "img": "images/items/magicseeds.png"
+  },
+  {
+    "name": "Pouch",
+    "type": "toggle",
+    "img": "images/items/pouch.png"
+  },
+  {
+    "name": "Full Moon Gong",
+    "type": "toggle",
+    "img": "images/items/fullmoongong.png"
+  },
+  {
+    "name": "Telephone",
+    "type": "toggle",
+    "img": "images/items/telephone.png"
+  },
+  {
+    "name": "Crown",
+    "type": "toggle",
+    "img": "images/items/crown.png"
+  },
+  {
+    "name": "Day or Night Spell",
+    "type": "toggle",
+    "img": "images/items/dayornightspell.png"
+  },
+  {
+    "name": "Earthen Figure",
+    "type": "toggle",
+    "img": "images/items/earthenfigure.png"
+  },
+  {
+    "name": "Saber",
+    "type": "toggle",
+    "img": "images/items/saber.png"
+  },
+  {
+    "name": "Goblet",
+    "type": "toggle",
+    "img": "images/items/goblet.png"
+  },
+  {
+    "name": "Teapot",
+    "type": "toggle",
+    "img": "images/items/teapot.png"
+  },
+  {
+    "name": "Magnifying Glass",
+    "type": "toggle",
+    "img": "images/items/magnifyingglass.png"
+  },
+  {
+    "name": "UFO",
+    "type": "toggle",
+    "img": "images/items/ufo.png"
+  },
+  {
+    "name": "Minicar",
+    "type": "toggle",
+    "img": "images/items/minicar.png"
+  },
+  {
+    "name": "Locomotive",
+    "type": "toggle",
+    "img": "images/items/locomotive.png"
+  },
+  {
+    "name": "Fire Drencher",
+    "type": "toggle",
+    "img": "images/items/firedrencher.png"
+  },
+  {
+    "name": "Red Crayon",
+    "type": "toggle",
+    "img": "images/items/redcrayon.png"
+  },
+  {
+    "name": "Brown Crayon",
+    "type": "toggle",
+    "img": "images/items/browncrayon.png"
+  },
+  {
+    "name": "Yellow Crayon",
+    "type": "toggle",
+    "img": "images/items/yellowcrayon.png"
+  },
+  {
+    "name": "Green Crayon",
+    "type": "toggle",
+    "img": "images/items/greencrayon.png"
+  },
+  {
+    "name": "Cyan Crayon",
+    "type": "toggle",
+    "img": "images/items/cyancrayon.png"
+  },
+  {
+    "name": "Blue Crayon",
+    "type": "toggle",
+    "img": "images/items/bluecrayon.png"
+  },
+  {
+    "name": "Pink Crayon",
+    "type": "toggle",
+    "img": "images/items/pinkcrayon.png"
+  },
+  {
+    "name": "Progressive Overalls",
+    "type": "progressive",
+    "stages": [
+      {
+        "name": "Progressive Overalls",
+        "img": "images/items/leadoveralls.png"
+      },
+      {
+        "name": "Progressive Overalls",
+        "img": "images/items/superjumpslamoveralls.png"
+      }
+    ]
+  },
+  {
+    "name": "Progressive Grab",
+    "type": "progressive",
+    "stages": [
+      {
+        "name": "Progressive Grab",
+        "img": "images/items/grabglove.png"
+      },
+      {
+        "name": "Progressive Grab",
+        "img": "images/items/supergrabgloves.png"
+      }
+    ]
+  },
+  {
+    "name": "Progressive Flippers",
+    "type": "progressive",
+    "stages": [
+      {
+        "name": "Progressive Flippers",
+        "img": "images/items/swimmingflippers.png"
+      },
+      {
+        "name": "Progressive Flippers",
+        "img": "images/items/princefrogsgloves.png"
+      }
+    ]
+  },
+  {
+    "name": "Lantern & Magical Flame",
+    "type": "toggle",
+    "img": "images/items/lanternmagicalflame.png"
+  },
+  {
+    "name": "Gears",
+    "type": "toggle",
+    "img": "images/items/gears.png"
+  },
+  {
+    "name": "Blue Book & Magic Wand",
+    "type": "toggle",
+    "img": "images/items/bluebookmagicwand.png"
+  },
+  {
+    "name": "Trident & Yellow Book",
+    "type": "toggle",
+    "img": "images/items/tridentyellowbook.png"
+  },
+  {
+    "name": "Skull Ring",
+    "type": "toggle",
+    "img": "images/items/skullring.png"
+  },
+  {
+    "name": "Tablets",
+    "type": "toggle",
+    "img": "images/items/tablets.png"
+  },
+  {
+    "name": "Scroll",
+    "type": "toggle",
+    "img": "images/items/scroll.png"
+  },
+  {
+    "name": "Tusk Set",
+    "type": "toggle",
+    "img": "images/items/tuskset.png"
+  },
+  {
+    "name": "Storm Pouch",
+    "type": "toggle",
+    "img": "images/items/stormpouch.png"
+  },
+  {
+    "name": "Chemicals",
+    "type": "toggle",
+    "img": "images/items/chemicals.png"
+  },
+  {
+    "name": "Glass Eyes",
+    "type": "toggle",
+    "img": "images/items/glasseyes.png"
+  },
+  {
+    "name": "Golden Eyes",
+    "type": "toggle",
+    "img": "images/items/goldeneyes.png"
+  },
+  {
+    "name": "Sun Medallion",
+    "type": "toggle",
+    "img": "images/items/sunmedallion.png"
+  },
+  {
+    "name": "Key Cards",
+    "type": "toggle",
+    "img": "images/items/keycards.png"
+  },
+  {
+    "name": "E1 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e1doorakey.png"
+  },
+  {
+    "name": "E1 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e1doorbkey.png"
+  },
+  {
+    "name": "E1 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_e1doordkey.png"
+  },
+  {
+    "name": "E2 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e2doorakey.png"
+  },
+  {
+    "name": "E2 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e2doorbkey.png"
+  },
+  {
+    "name": "E2 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_e2doorckey.png"
+  },
+  {
+    "name": "E2 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_e2doordkey.png"
+  },
+  {
+    "name": "E2 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_e2doorekey.png"
+  },
+  {
+    "name": "E3 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorakey.png"
+  },
+  {
+    "name": "E3 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorbkey.png"
+  },
+  {
+    "name": "E3 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorckey.png"
+  },
+  {
+    "name": "E3 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doordkey.png"
+  },
+  {
+    "name": "E3 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorekey.png"
+  },
+  {
+    "name": "E3 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorfkey.png"
+  },
+  {
+    "name": "E3 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_e3doorgkey.png"
+  },
+  {
+    "name": "E4 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e4doorakey.png"
+  },
+  {
+    "name": "E4 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e4doorbkey.png"
+  },
+  {
+    "name": "E4 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_e4doorckey.png"
+  },
+  {
+    "name": "E4 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_e4doordkey.png"
+  },
+  {
+    "name": "E6 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e6doorakey.png"
+  },
+  {
+    "name": "E6 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e6doorbkey.png"
+  },
+  {
+    "name": "E6 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_e6doorckey.png"
+  },
+  {
+    "name": "E7 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_e7doorakey.png"
+  },
+  {
+    "name": "E7 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_e7doorbkey.png"
+  },
+  {
+    "name": "E7 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_e7doorckey.png"
+  },
+  {
+    "name": "N1 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n1doorakey.png"
+  },
+  {
+    "name": "N1 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n1doorbkey.png"
+  },
+  {
+    "name": "N1 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_n1doordkey.png"
+  },
+  {
+    "name": "N2 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doorakey.png"
+  },
+  {
+    "name": "N2 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doorbkey.png"
+  },
+  {
+    "name": "N2 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doorckey.png"
+  },
+  {
+    "name": "N2 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doordkey.png"
+  },
+  {
+    "name": "N2 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doorekey.png"
+  },
+  {
+    "name": "N2 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_n2doorfkey.png"
+  },
+  {
+    "name": "N3 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n3doorakey.png"
+  },
+  {
+    "name": "N3 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n3doorbkey.png"
+  },
+  {
+    "name": "N4 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorakey.png"
+  },
+  {
+    "name": "N4 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorbkey.png"
+  },
+  {
+    "name": "N4 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorckey.png"
+  },
+  {
+    "name": "N4 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doordkey.png"
+  },
+  {
+    "name": "N4 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorekey.png"
+  },
+  {
+    "name": "N4 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorfkey.png"
+  },
+  {
+    "name": "N4 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_n4doorgkey.png"
+  },
+  {
+    "name": "N5 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorakey.png"
+  },
+  {
+    "name": "N5 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorbkey.png"
+  },
+  {
+    "name": "N5 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorckey.png"
+  },
+  {
+    "name": "N5 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doordkey.png"
+  },
+  {
+    "name": "N5 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorekey.png"
+  },
+  {
+    "name": "N5 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorfkey.png"
+  },
+  {
+    "name": "N5 - Door H Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorhkey.png"
+  },
+  {
+    "name": "N5 - Door I Key",
+    "type": "toggle",
+    "img": "images/items/door_n5doorikey.png"
+  },
+  {
+    "name": "N6 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_n6doorakey.png"
+  },
+  {
+    "name": "N6 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_n6doorbkey.png"
+  },
+  {
+    "name": "N6 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_n6doorckey.png"
+  },
+  {
+    "name": "N6 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_n6doordkey.png"
+  },
+  {
+    "name": "S1 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorakey.png"
+  },
+  {
+    "name": "S1 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorbkey.png"
+  },
+  {
+    "name": "S1 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorckey.png"
+  },
+  {
+    "name": "S1 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doordkey.png"
+  },
+  {
+    "name": "S1 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorekey.png"
+  },
+  {
+    "name": "S1 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorfkey.png"
+  },
+  {
+    "name": "S1 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorgkey.png"
+  },
+  {
+    "name": "S1 - Door H Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorhkey.png"
+  },
+  {
+    "name": "S1 - Door I Key",
+    "type": "toggle",
+    "img": "images/items/door_s1doorikey.png"
+  },
+  {
+    "name": "S2 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_s2doorakey.png"
+  },
+  {
+    "name": "S2 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_s2doorbkey.png"
+  },
+  {
+    "name": "S2 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_s2doorckey.png"
+  },
+  {
+    "name": "S2 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_s2doordkey.png"
+  },
+  {
+    "name": "S2 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_s2doorekey.png"
+  },
+  {
+    "name": "S3 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_s3doorbkey.png"
+  },
+  {
+    "name": "S5 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_s5doorakey.png"
+  },
+  {
+    "name": "S5 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_s5doorbkey.png"
+  },
+  {
+    "name": "S5 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_s5doorckey.png"
+  },
+  {
+    "name": "S5 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_s5doordkey.png"
+  },
+  {
+    "name": "S6 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_s6doorakey.png"
+  },
+  {
+    "name": "S6 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_s6doorbkey.png"
+  },
+  {
+    "name": "S6 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_s6doorckey.png"
+  },
+  {
+    "name": "S6 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_s6doordkey.png"
+  },
+  {
+    "name": "S6 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_s6doorfkey.png"
+  },
+  {
+    "name": "W1 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorakey.png"
+  },
+  {
+    "name": "W1 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorbkey.png"
+  },
+  {
+    "name": "W1 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorckey.png"
+  },
+  {
+    "name": "W1 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doordkey.png"
+  },
+  {
+    "name": "W1 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorekey.png"
+  },
+  {
+    "name": "W1 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorfkey.png"
+  },
+  {
+    "name": "W1 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorgkey.png"
+  },
+  {
+    "name": "W1 - Door H Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorhkey.png"
+  },
+  {
+    "name": "W1 - Door I Key",
+    "type": "toggle",
+    "img": "images/items/door_w1doorikey.png"
+  },
+  {
+    "name": "W2 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doorakey.png"
+  },
+  {
+    "name": "W2 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doorbkey.png"
+  },
+  {
+    "name": "W2 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doorckey.png"
+  },
+  {
+    "name": "W2 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doordkey.png"
+  },
+  {
+    "name": "W2 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doorekey.png"
+  },
+  {
+    "name": "W2 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_w2doorgkey.png"
+  },
+  {
+    "name": "W3 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w3doorakey.png"
+  },
+  {
+    "name": "W3 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w3doorckey.png"
+  },
+  {
+    "name": "W3 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_w3doorekey.png"
+  },
+  {
+    "name": "W4 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorakey.png"
+  },
+  {
+    "name": "W4 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorbkey.png"
+  },
+  {
+    "name": "W4 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorckey.png"
+  },
+  {
+    "name": "W4 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doordkey.png"
+  },
+  {
+    "name": "W4 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorgkey.png"
+  },
+  {
+    "name": "W4 - Door H Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorhkey.png"
+  },
+  {
+    "name": "W4 - Door I Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorikey.png"
+  },
+  {
+    "name": "W4 - Door J Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorjkey.png"
+  },
+  {
+    "name": "W4 - Door K Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorkkey.png"
+  },
+  {
+    "name": "W4 - Door L Key",
+    "type": "toggle",
+    "img": "images/items/door_w4doorlkey.png"
+  },
+  {
+    "name": "W5 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorakey.png"
+  },
+  {
+    "name": "W5 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorbkey.png"
+  },
+  {
+    "name": "W5 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorckey.png"
+  },
+  {
+    "name": "W5 - Door D Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doordkey.png"
+  },
+  {
+    "name": "W5 - Door E Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorekey.png"
+  },
+  {
+    "name": "W5 - Door F Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorfkey.png"
+  },
+  {
+    "name": "W5 - Door G Key",
+    "type": "toggle",
+    "img": "images/items/door_w5doorgkey.png"
+  },
+  {
+    "name": "W6 - Door A Key",
+    "type": "toggle",
+    "img": "images/items/door_w6doorakey.png"
+  },
+  {
+    "name": "W6 - Door B Key",
+    "type": "toggle",
+    "img": "images/items/door_w6doorbkey.png"
+  },
+  {
+    "name": "W6 - Door C Key",
+    "type": "toggle",
+    "img": "images/items/door_w6doorckey.png"
+  },
+  {
+    "name": "Out of the Woods Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_outofthewoodsgreykey.png"
+  },
+  {
+    "name": "Out of the Woods Red Key",
+    "type": "toggle",
+    "img": "images/items/key_outofthewoodsredkey.png"
+  },
+  {
+    "name": "Out of the Woods Green Key",
+    "type": "toggle",
+    "img": "images/items/key_outofthewoodsgreenkey.png"
+  },
+  {
+    "name": "Out of the Woods Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_outofthewoodsbluekey.png"
+  },
+  {
+    "name": "The Peaceful Village Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thepeacefulvillagegreykey.png"
+  },
+  {
+    "name": "The Peaceful Village Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thepeacefulvillageredkey.png"
+  },
+  {
+    "name": "The Peaceful Village Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thepeacefulvillagegreenkey.png"
+  },
+  {
+    "name": "The Peaceful Village Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thepeacefulvillagebluekey.png"
+  },
+  {
+    "name": "The Vast Plain Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thevastplaingreykey.png"
+  },
+  {
+    "name": "The Vast Plain Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thevastplainredkey.png"
+  },
+  {
+    "name": "The Vast Plain Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thevastplaingreenkey.png"
+  },
+  {
+    "name": "The Vast Plain Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thevastplainbluekey.png"
+  },
+  {
+    "name": "Bank of the Wild River Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_bankofthewildrivergreykey.png"
+  },
+  {
+    "name": "Bank of the Wild River Red Key",
+    "type": "toggle",
+    "img": "images/items/key_bankofthewildriverredkey.png"
+  },
+  {
+    "name": "Bank of the Wild River Green Key",
+    "type": "toggle",
+    "img": "images/items/key_bankofthewildrivergreenkey.png"
+  },
+  {
+    "name": "Bank of the Wild River Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_bankofthewildriverbluekey.png"
+  },
+  {
+    "name": "The Tidal Coast Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thetidalcoastgreykey.png"
+  },
+  {
+    "name": "The Tidal Coast Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thetidalcoastredkey.png"
+  },
+  {
+    "name": "The Tidal Coast Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thetidalcoastgreenkey.png"
+  },
+  {
+    "name": "The Tidal Coast Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thetidalcoastbluekey.png"
+  },
+  {
+    "name": "Sea Turtle Rocks Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_seaturtlerocksgreykey.png"
+  },
+  {
+    "name": "Sea Turtle Rocks Red Key",
+    "type": "toggle",
+    "img": "images/items/key_seaturtlerocksredkey.png"
+  },
+  {
+    "name": "Sea Turtle Rocks Green Key",
+    "type": "toggle",
+    "img": "images/items/key_seaturtlerocksgreenkey.png"
+  },
+  {
+    "name": "Sea Turtle Rocks Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_seaturtlerocksbluekey.png"
+  },
+  {
+    "name": "Desert Ruins Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_desertruinsgreykey.png"
+  },
+  {
+    "name": "Desert Ruins Red Key",
+    "type": "toggle",
+    "img": "images/items/key_desertruinsredkey.png"
+  },
+  {
+    "name": "Desert Ruins Green Key",
+    "type": "toggle",
+    "img": "images/items/key_desertruinsgreenkey.png"
+  },
+  {
+    "name": "Desert Ruins Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_desertruinsbluekey.png"
+  },
+  {
+    "name": "The Volcano's Base Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thevolcanosbasegreykey.png"
+  },
+  {
+    "name": "The Volcano's Base Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thevolcanosbaseredkey.png"
+  },
+  {
+    "name": "The Volcano's Base Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thevolcanosbasegreenkey.png"
+  },
+  {
+    "name": "The Volcano's Base Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thevolcanosbasebluekey.png"
+  },
+  {
+    "name": "The Pool of Rain Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thepoolofraingreykey.png"
+  },
+  {
+    "name": "The Pool of Rain Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thepoolofrainredkey.png"
+  },
+  {
+    "name": "The Pool of Rain Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thepoolofraingreenkey.png"
+  },
+  {
+    "name": "The Pool of Rain Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thepoolofrainbluekey.png"
+  },
+  {
+    "name": "A Town in Chaos Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_atowninchaosgreykey.png"
+  },
+  {
+    "name": "A Town in Chaos Red Key",
+    "type": "toggle",
+    "img": "images/items/key_atowninchaosredkey.png"
+  },
+  {
+    "name": "A Town in Chaos Green Key",
+    "type": "toggle",
+    "img": "images/items/key_atowninchaosgreenkey.png"
+  },
+  {
+    "name": "A Town in Chaos Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_atowninchaosbluekey.png"
+  },
+  {
+    "name": "Beneath the Waves Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_beneaththewavesgreykey.png"
+  },
+  {
+    "name": "Beneath the Waves Red Key",
+    "type": "toggle",
+    "img": "images/items/key_beneaththewavesredkey.png"
+  },
+  {
+    "name": "Beneath the Waves Green Key",
+    "type": "toggle",
+    "img": "images/items/key_beneaththewavesgreenkey.png"
+  },
+  {
+    "name": "Beneath the Waves Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_beneaththewavesbluekey.png"
+  },
+  {
+    "name": "The West Crater Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thewestcratergreykey.png"
+  },
+  {
+    "name": "The West Crater Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thewestcraterredkey.png"
+  },
+  {
+    "name": "The West Crater Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thewestcratergreenkey.png"
+  },
+  {
+    "name": "The West Crater Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thewestcraterbluekey.png"
+  },
+  {
+    "name": "The Grasslands Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thegrasslandsgreykey.png"
+  },
+  {
+    "name": "The Grasslands Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thegrasslandsredkey.png"
+  },
+  {
+    "name": "The Grasslands Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thegrasslandsgreenkey.png"
+  },
+  {
+    "name": "The Grasslands Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thegrasslandsbluekey.png"
+  },
+  {
+    "name": "The Big Bridge Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thebigbridgegreykey.png"
+  },
+  {
+    "name": "The Big Bridge Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thebigbridgeredkey.png"
+  },
+  {
+    "name": "The Big Bridge Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thebigbridgegreenkey.png"
+  },
+  {
+    "name": "The Big Bridge Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thebigbridgebluekey.png"
+  },
+  {
+    "name": "Tower of Revival Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_towerofrevivalgreykey.png"
+  },
+  {
+    "name": "Tower of Revival Red Key",
+    "type": "toggle",
+    "img": "images/items/key_towerofrevivalredkey.png"
+  },
+  {
+    "name": "Tower of Revival Green Key",
+    "type": "toggle",
+    "img": "images/items/key_towerofrevivalgreenkey.png"
+  },
+  {
+    "name": "Tower of Revival Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_towerofrevivalbluekey.png"
+  },
+  {
+    "name": "The Steep Canyon Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thesteepcanyongreykey.png"
+  },
+  {
+    "name": "The Steep Canyon Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thesteepcanyonredkey.png"
+  },
+  {
+    "name": "The Steep Canyon Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thesteepcanyongreenkey.png"
+  },
+  {
+    "name": "The Steep Canyon Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thesteepcanyonbluekey.png"
+  },
+  {
+    "name": "Cave of Flames Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_caveofflamesgreykey.png"
+  },
+  {
+    "name": "Cave of Flames Red Key",
+    "type": "toggle",
+    "img": "images/items/key_caveofflamesredkey.png"
+  },
+  {
+    "name": "Cave of Flames Green Key",
+    "type": "toggle",
+    "img": "images/items/key_caveofflamesgreenkey.png"
+  },
+  {
+    "name": "Cave of Flames Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_caveofflamesbluekey.png"
+  },
+  {
+    "name": "Above the Clouds Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_abovethecloudsgreykey.png"
+  },
+  {
+    "name": "Above the Clouds Red Key",
+    "type": "toggle",
+    "img": "images/items/key_abovethecloudsredkey.png"
+  },
+  {
+    "name": "Above the Clouds Green Key",
+    "type": "toggle",
+    "img": "images/items/key_abovethecloudsgreenkey.png"
+  },
+  {
+    "name": "Above the Clouds Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_abovethecloudsbluekey.png"
+  },
+  {
+    "name": "The Stagnant Swamp Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thestagnantswampgreykey.png"
+  },
+  {
+    "name": "The Stagnant Swamp Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thestagnantswampredkey.png"
+  },
+  {
+    "name": "The Stagnant Swamp Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thestagnantswampgreenkey.png"
+  },
+  {
+    "name": "The Stagnant Swamp Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thestagnantswampbluekey.png"
+  },
+  {
+    "name": "The Frigid Sea Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thefrigidseagreykey.png"
+  },
+  {
+    "name": "The Frigid Sea Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thefrigidsearedkey.png"
+  },
+  {
+    "name": "The Frigid Sea Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thefrigidseagreenkey.png"
+  },
+  {
+    "name": "The Frigid Sea Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thefrigidseabluekey.png"
+  },
+  {
+    "name": "Castle of Illusions Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_castleofillusionsgreykey.png"
+  },
+  {
+    "name": "Castle of Illusions Red Key",
+    "type": "toggle",
+    "img": "images/items/key_castleofillusionsredkey.png"
+  },
+  {
+    "name": "Castle of Illusions Green Key",
+    "type": "toggle",
+    "img": "images/items/key_castleofillusionsgreenkey.png"
+  },
+  {
+    "name": "Castle of Illusions Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_castleofillusionsbluekey.png"
+  },
+  {
+    "name": "The Colossal Hole Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thecolossalholegreykey.png"
+  },
+  {
+    "name": "The Colossal Hole Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thecolossalholeredkey.png"
+  },
+  {
+    "name": "The Colossal Hole Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thecolossalholegreenkey.png"
+  },
+  {
+    "name": "The Colossal Hole Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thecolossalholebluekey.png"
+  },
+  {
+    "name": "The Warped Void Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_thewarpedvoidgreykey.png"
+  },
+  {
+    "name": "The Warped Void Red Key",
+    "type": "toggle",
+    "img": "images/items/key_thewarpedvoidredkey.png"
+  },
+  {
+    "name": "The Warped Void Green Key",
+    "type": "toggle",
+    "img": "images/items/key_thewarpedvoidgreenkey.png"
+  },
+  {
+    "name": "The Warped Void Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_thewarpedvoidbluekey.png"
+  },
+  {
+    "name": "The East Crater Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_theeastcratergreykey.png"
+  },
+  {
+    "name": "The East Crater Red Key",
+    "type": "toggle",
+    "img": "images/items/key_theeastcraterredkey.png"
+  },
+  {
+    "name": "The East Crater Green Key",
+    "type": "toggle",
+    "img": "images/items/key_theeastcratergreenkey.png"
+  },
+  {
+    "name": "The East Crater Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_theeastcraterbluekey.png"
+  },
+  {
+    "name": "Forest of Fear Grey Key",
+    "type": "toggle",
+    "img": "images/items/key_forestoffeargreykey.png"
+  },
+  {
+    "name": "Forest of Fear Red Key",
+    "type": "toggle",
+    "img": "images/items/key_forestoffearredkey.png"
+  },
+  {
+    "name": "Forest of Fear Green Key",
+    "type": "toggle",
+    "img": "images/items/key_forestoffeargreenkey.png"
+  },
+  {
+    "name": "Forest of Fear Blue Key",
+    "type": "toggle",
+    "img": "images/items/key_forestoffearbluekey.png"
+  },
+  {
+    "name": "Out of the Woods Keyring",
+    "type": "toggle",
+    "img": "images/items/key_outofthewoodskeyring.png"
+  },
+  {
+    "name": "The Peaceful Village Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thepeacefulvillagekeyring.png"
+  },
+  {
+    "name": "The Vast Plain Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thevastplainkeyring.png"
+  },
+  {
+    "name": "Bank of the Wild River Keyring",
+    "type": "toggle",
+    "img": "images/items/key_bankofthewildriverkeyring.png"
+  },
+  {
+    "name": "The Tidal Coast Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thetidalcoastkeyring.png"
+  },
+  {
+    "name": "Sea Turtle Rocks Keyring",
+    "type": "toggle",
+    "img": "images/items/key_seaturtlerockskeyring.png"
+  },
+  {
+    "name": "Desert Ruins Keyring",
+    "type": "toggle",
+    "img": "images/items/key_desertruinskeyring.png"
+  },
+  {
+    "name": "The Volcano's Base Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thevolcanosbasekeyring.png"
+  },
+  {
+    "name": "The Pool of Rain Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thepoolofrainkeyring.png"
+  },
+  {
+    "name": "A Town in Chaos Keyring",
+    "type": "toggle",
+    "img": "images/items/key_atowninchaoskeyring.png"
+  },
+  {
+    "name": "Beneath the Waves Keyring",
+    "type": "toggle",
+    "img": "images/items/key_beneaththewaveskeyring.png"
+  },
+  {
+    "name": "The West Crater Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thewestcraterkeyring.png"
+  },
+  {
+    "name": "The Grasslands Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thegrasslandskeyring.png"
+  },
+  {
+    "name": "The Big Bridge Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thebigbridgekeyring.png"
+  },
+  {
+    "name": "Tower of Revival Keyring",
+    "type": "toggle",
+    "img": "images/items/key_towerofrevivalkeyring.png"
+  },
+  {
+    "name": "The Steep Canyon Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thesteepcanyonkeyring.png"
+  },
+  {
+    "name": "Cave of Flames Keyring",
+    "type": "toggle",
+    "img": "images/items/key_caveofflameskeyring.png"
+  },
+  {
+    "name": "Above the Clouds Keyring",
+    "type": "toggle",
+    "img": "images/items/key_abovethecloudskeyring.png"
+  },
+  {
+    "name": "The Stagnant Swamp Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thestagnantswampkeyring.png"
+  },
+  {
+    "name": "The Frigid Sea Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thefrigidseakeyring.png"
+  },
+  {
+    "name": "Castle of Illusions Keyring",
+    "type": "toggle",
+    "img": "images/items/key_castleofillusionskeyring.png"
+  },
+  {
+    "name": "The Colossal Hole Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thecolossalholekeyring.png"
+  },
+  {
+    "name": "The Warped Void Keyring",
+    "type": "toggle",
+    "img": "images/items/key_thewarpedvoidkeyring.png"
+  },
+  {
+    "name": "The East Crater Keyring",
+    "type": "toggle",
+    "img": "images/items/key_theeastcraterkeyring.png"
+  },
+  {
+    "name": "Forest of Fear Keyring",
+    "type": "toggle",
+    "img": "images/items/key_forestoffearkeyring.png"
+  }
 ]
