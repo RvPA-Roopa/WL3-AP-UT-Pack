@@ -8,11 +8,31 @@ coin block and locked door marked, an overworld map, and item icons.
 
 ## Install
 
-1. Download `WL3AP.zip` from the [Releases](../../releases) page. Use the
-   release file, not GitHub's "Download ZIP" button: that one wraps the files
-   in an extra folder and the tracker won't find them.
-2. Open Universal Tracker with a Wario Land 3 slot. The first time, it asks
-   for the map pack: pick the zip.
+You need Universal Tracker itself and this map pack.
+
+### 1. Universal Tracker
+
+1. Go to the [Universal Tracker releases](https://github.com/FarisTheAncient/Archipelago/releases)
+   and download `tracker.apworld` from the newest release. The pack was
+   tested with v0.3.8; older versions may not show the maps.
+2. Double-click the downloaded file to install it, or copy it into the
+   `custom_worlds` folder of your Archipelago installation. If an older
+   `tracker.apworld` is already there, replace it.
+3. Restart the Archipelago Launcher. "Universal Tracker" now appears in its
+   list.
+
+Universal Tracker also needs the Wario Land 3 apworld installed, the same
+version the seed was generated with.
+
+### 2. The map pack
+
+1. Download `WL3AP.zip` from this repository's [Releases](../../releases)
+   page. Use the release file, not GitHub's "Download ZIP" button: that one
+   wraps the files in an extra folder and the tracker won't find them.
+2. Keep the zip somewhere it can stay. Do not unpack it.
+3. Open Universal Tracker from the Launcher and connect to your Wario Land 3
+   slot. The first time, it asks for the map pack: pick the zip. The maps are
+   on the tracker's map tab.
 
 To change the pack later, edit `ut_pack_path` under `wl3_options` in your
 Archipelago `host.yaml`.
