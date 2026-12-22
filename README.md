@@ -1,10 +1,11 @@
-# Wario Land 3 Archipelago: Universal Tracker map pack
+# Wario Land 3 UT Map Tracker
 
-Level maps for the map tab of [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.9)
+Level maps with auto-tabbing for the map tab of [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.9)
 when playing [Wario Land 3 Archipelago](https://github.com/RvPA-Roopa/Wario-Land-3-Archipelago).
 
 It has a map of each of the 25 levels with every chest, key, Musical Coin,
-coin block and locked door marked, an overworld map, and item icons.
+coin block and locked door marked, an overworld map, and item icons, that automatically swaps 
+to whatever level you enter.
 
 ## Install
 
@@ -18,11 +19,10 @@ You need Universal Tracker itself and this map pack.
 2. Double-click the downloaded file to install it, or copy it into the
    `custom_worlds` folder of your Archipelago installation. If an older
    `tracker.apworld` is already there, replace it.
-3. Restart the Archipelago Launcher. "Universal Tracker" now appears in its
-   list.
+3. Restart the Archipelago Launcher. "Universal Tracker" will now be updated (and shown if it wasn't previously installed)
 
-Universal Tracker also needs the Wario Land 3 apworld installed, the same
-version the seed was generated with.
+**Universal Tracker also needs the Wario Land 3 apworld installed, the same
+version the seed was generated with.**
 
 ### 2. The map pack
 
@@ -39,8 +39,8 @@ Archipelago `host.yaml`.
 
 ## Notes
 
-- This is a pack for Universal Tracker only. It has no logic of its own (the
-  apworld supplies that), so it does not work as a standalone PopTracker pack.
+**This is a pack for Universal Tracker only. It has no logic of its own (the
+  apworld supplies that), so it does not work as a standalone PopTracker pack.**
 
 ## Credits
 
